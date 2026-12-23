@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-labelledby="t">
+  <title id="t">Nguyễn Hoàng Chiến, .NET Backend Developer</title>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .name { font-size: 50px; font-weight: 700; fill: #eef6f6; }
+    .role { font-size: 27px; font-weight: 600; fill: #45cbc4; }
+    .line { font-size: 20px; fill: #9dbac0; }
+    .node rect { fill: #11303d; stroke: #3a8f92; stroke-width: 2; }
+    .node text { font-size: 19px; fill: #e2f1f1; text-anchor: middle; }
+    .queue rect { stroke: #ff7355; }
+    .edge { fill: none; stroke: #356372; stroke-width: 2; }
+    .request { fill: #45cbc4; }
+    .message { fill: #ff7355; }
+    @media (prefers-reduced-motion: reduce) { .request, .message { display: none; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.1" fill="#1b4250" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="300" rx="18" fill="#0b1c27" />
+  <rect x="610" width="652" height="300" fill="url(#grid)" />
+
+  <text class="name" x="60" y="130">Nguyễn Hoàng Chiến</text>
+  <text class="role" x="62" y="179">.NET Backend Developer</text>
+  <text class="line" x="62" y="219">REST APIs, event-driven services, PostgreSQL</text>
+
+  <path class="edge" d="M734 150H806" />
+  <path class="edge" d="M886 140C940 108 980 84 1064 84" />
+  <path class="edge" d="M886 160C904 196 912 216 938 216" />
+  <path class="edge" d="M1062 216H1112" />
+  <path class="edge" d="M1162 190V110" />
+
+  <circle class="request" r="6">
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M734 150H806L886 140C940 108 980 84 1064 84" />
+  </circle>
+  <circle class="message" r="6">
+    <animateMotion dur="5.2s" begin="-2s" repeatCount="indefinite" path="M886 160C904 196 912 216 938 216H1062H1112L1162 190V110" />
+  </circle>
+
+  <g class="node"><rect x="642" y="124" width="92" height="52" rx="9" /><text x="688" y="157">Client</text></g>
+  <g class="node"><rect x="806" y="124" width="80" height="52" rx="9" /><text x="846" y="157">API</text></g>
+  <g class="node"><rect x="1064" y="58" width="152" height="52" rx="9" /><text x="1140" y="91">PostgreSQL</text></g>
+  <g class="node queue"><rect x="938" y="190" width="124" height="52" rx="9" /><text x="1000" y="223">RabbitMQ</text></g>
+  <g class="node"><rect x="1112" y="190" width="104" height="52" rx="9" /><text x="1164" y="223">Worker</text></g>
+</svg>
